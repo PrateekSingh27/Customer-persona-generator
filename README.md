@@ -7,7 +7,7 @@
 | **Purva Joshi** | **Team Lead** | jpurva63@gmail.com |
 | **Suraj Kapoor** | Member | suraj08kapoor@gmail.com |
 | **Gaurav Joshi** | Member | gauravrpjoshi1205@gmail.com |
-
+| **Prateek Singh** | Member | prateek6394121233singh@gmail.com |
 ---
 
 🌐 **Live Demo:** https://customer-persona-generator-aszn.onrender.com/
